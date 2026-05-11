@@ -1,0 +1,5 @@
+librosa
+numpy
+music21
+scipy
+matplotlib
